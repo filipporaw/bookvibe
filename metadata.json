@@ -1,0 +1,7 @@
+{
+  "name": "BookVibe",
+  "description": "Un'applicazione moderna per gestire la tua libreria personale, tracciare le letture e scoprire nuovi libri tramite Open Library API.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
